@@ -130,8 +130,8 @@
             <span class="brand-name">Raghu Killi</span>
         </a>
 
-        <nav>
-            <ul class="nav-links">
+        <nav aria-label="Primary Navigation">
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
@@ -143,18 +143,28 @@
 
         <div class="nav-right">
             <a href="#resume" class="btn-resume">
-                <i class="fa-solid fa-file-arrow-down"></i>
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
                 Resume
             </a>
+            <button type="button"
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
         </div>
 
     </header>
 
 
+    <main id="main-content">
+
     <!-- =========================
          HERO
     ========================== -->
-    <section class="hero">
+    <section id="home" class="hero">
 
         <div class="hero-content">
             <!-- Open to Opportunities Badge -->
@@ -183,9 +193,9 @@
 
             <!-- Quick Meta Links: GitHub, LinkedIn, Location -->
             <div class="hero-meta">
-                <a href="https://github.com/Raghukilli77" target="_blank" class="meta-item"><i class="fa-brands fa-github"></i> GitHub</a>
-                <a href="https://www.linkedin.com/in/raghu-killi/" target="_blank" class="meta-item"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-                <span class="meta-item location-item"><i class="fa-solid fa-location-dot"></i> Jaggampeta, AP, India</span>
+                <a href="https://github.com/Raghukilli77" target="_blank" rel="noopener noreferrer" class="meta-item"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/raghu-killi/" target="_blank" rel="noopener noreferrer" class="meta-item"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                <span class="meta-item location-item"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Jaggampeta, AP, India</span>
             </div>
 
             <div class="hero-btns">
@@ -346,7 +356,7 @@
                 <div class="skill-tags">
                     <span>HTML</span>
                     <span>CSS</span>
-                    <span>JavaScript</span>
+                    <span>Responsive UI</span>
                 </div>
 
             </div>
@@ -566,14 +576,17 @@
 
                         <a href="https://github.com/Raghukilli77"
                            target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GymPilot on GitHub"
                            title="GitHub">
-                            <i class="fa-brands fa-github"></i>
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
                         </a>
 
                         <a href="https://gympilotx.vercel.app/"
                            class="live-btn" target="_blank"
+                           rel="noopener noreferrer"
                            title="Live Demo">
-                            <i class="fa-solid fa-globe"></i>
+                            <i class="fa-solid fa-globe" aria-hidden="true"></i>
                             Live Demo
                         </a>
 
@@ -630,14 +643,17 @@
 
                         <a href="https://github.com/Raghukilli77"
                            target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="Student Management System on GitHub"
                            title="GitHub">
-                            <i class="fa-brands fa-github"></i>
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
                         </a>
 
                         <a href="https://raghukilli77.github.io/student-management-system/"
                            class="live-btn" target="_blank"
+                           rel="noopener noreferrer"
                            title="Live Demo">
-                            <i class="fa-solid fa-globe"></i>
+                            <i class="fa-solid fa-globe" aria-hidden="true"></i>
                             Live Demo
                         </a>
 
@@ -809,13 +825,22 @@
 
             <div class="resume-actions">
 
-                <!-- Replace # with actual resume PDF -->
                 <a href="./assets/raghucv.pdf"
                    class="btn btn-primary"
-                   target="_blank">
+                   target="_blank"
+                   rel="noopener noreferrer">
 
-                    <i class="fa-solid fa-eye"></i>
+                    <i class="fa-solid fa-eye" aria-hidden="true"></i>
                     View Resume
+
+                </a>
+
+                <a href="./assets/raghucv.pdf"
+                   class="btn btn-outline"
+                   download="Raghu_Killi_CV.pdf">
+
+                    <i class="fa-solid fa-download" aria-hidden="true"></i>
+                    Download CV
 
                 </a>
 
@@ -843,29 +868,43 @@
                 software development?
             </p>
 
-            <a href="mailto:raghukilli99@gmail.com"
-               class="btn btn-primary">
+            <div class="contact-actions">
+                <a href="mailto:raghukilli99@gmail.com"
+                   class="btn btn-primary">
 
-                <i class="fa-solid fa-envelope"></i>
-                raghukilli99@gmail.com
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    raghukilli99@gmail.com
 
-            </a>
+                </a>
+
+                <button type="button"
+                        class="btn btn-outline btn-copy"
+                        id="copy-email-btn"
+                        aria-label="Copy email address">
+                    <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                    <span>Copy Email</span>
+                </button>
+            </div>
 
             <div class="social-icons">
 
                 <a href="https://github.com/Raghukilli77"
                    target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub Profile"
                    title="GitHub">
 
-                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
 
                 </a>
 
                 <a href="https://www.linkedin.com/in/raghu-killi/"
                    target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn Profile"
                    title="LinkedIn">
 
-                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
 
                 </a>
 
@@ -874,6 +913,17 @@
         </div>
 
     </section>
+
+    </main>
+
+
+    <button type="button"
+            id="back-to-top"
+            class="back-to-top"
+            aria-label="Back to top"
+            title="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
 
 
     <!-- =========================
@@ -914,6 +964,8 @@
         });
 
     </script>
+
+    <script src="./script.js" defer></script>
 
 </body>
 </html>

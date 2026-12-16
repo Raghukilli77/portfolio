@@ -1,31 +1,30 @@
+# CodeByRaghu (Code By Raghu) — Developer Portfolio
 
-# Raghu's Portfolio
-view live:https://raghukilli77.github.io/portfolio/
+Official developer portfolio of **Raghu Veera Durga Killi**.
 
-Personal developer portfolio showcasing my:
+Live Website: https://codebyraghu.vercel.app/
 
-- Full-stack development
-- Frontend development
-- Projects
-- Technical skills
-- Experience
+## Highlights
+
+- Solo Leveling-inspired dark system UI (`#07090e` / `#00f0ff` / `#00ff88`)
+- Responsive navigation with mobile menu & scroll-spy
+- Sections for Education, Tech Arsenal, Experience, Featured Projects, Currently Building, Resume (View & Download), and Contact
+- SEO & social sharing setup (`og:image`, `twitter:image`, `WebSite` + `Person` JSON-LD, `robots.txt`, `sitemap.xml`, multi-size favicons)
 
 ## Tech Stack
 
-HTML
-CSS
-JavaScript
+- HTML5
+- CSS3
+- Vanilla JavaScript
 
 ## Featured Projects
 
-GymPilot
-Student Management System
-Network Ghost
-
-## Live Website
-
-...
+- **GymPilot** — Gym membership & owner dashboard ([Live Demo](https://gympilotx.vercel.app/))
+- **Student Management System** — Student record manager ([Live Demo](https://raghukilli77.github.io/student-management-system/))
+- **Network Ghost** — Spatial network intelligence (Android / Kotlin, currently building)
 
 ## Author
 
-Raghu Veera Durga Killi
+**Raghu Veera Durga Killi**  
+GitHub: https://github.com/Raghukilli77  
+LinkedIn: https://www.linkedin.com/in/raghu-killi/
